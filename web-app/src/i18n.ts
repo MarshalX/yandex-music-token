@@ -10,11 +10,6 @@ const dict = {
       'Получение токена OAuth для аккаунта Яндекс Музыки: в браузере, через расширение или приложение для Android.',
     tagline: 'Получение токена OAuth для аккаунта Яндекс Музыки',
     nav: { docs: 'Документация API', github: 'GitHub' },
-    banner: {
-      text: 'Сайт переехал на новый адрес',
-      link: 'ym-token.marshal.dev',
-      tail: '. Старый домен music-yandex-bot.ru скоро перестанет работать. Сохраните новый адрес в закладки.',
-    },
     hero: {
       title: 'Токен для Яндекс Музыки',
       subtitle:
@@ -97,11 +92,6 @@ const dict = {
       'Extract the OAuth token of your Yandex Music account: in the browser, via a browser extension, or an Android app.',
     tagline: 'Extract the OAuth token of your Yandex Music account',
     nav: { docs: 'API docs', github: 'GitHub' },
-    banner: {
-      text: 'The site has moved to',
-      link: 'ym-token.marshal.dev',
-      tail: '. The old domain music-yandex-bot.ru will stop working soon. Please bookmark the new address.',
-    },
     hero: {
       title: 'Your Yandex Music token',
       subtitle:

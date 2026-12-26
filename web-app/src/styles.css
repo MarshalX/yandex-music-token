@@ -134,23 +134,6 @@ a:hover {
   color: var(--accent-ink);
 }
 
-.banner {
-  margin: 6px 0 28px;
-  padding: 12px 16px;
-  border: 1px solid var(--accent-strong);
-  background: color-mix(in srgb, var(--accent) 18%, var(--surface));
-  border-radius: var(--radius-sm);
-  font-size: 0.9rem;
-  text-align: center;
-  color: var(--text);
-}
-
-.banner a {
-  font-weight: 700;
-  color: var(--text);
-  text-decoration: underline;
-}
-
 .hero {
   text-align: center;
   padding: 16px 0 8px;
